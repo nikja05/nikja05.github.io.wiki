@@ -5,7 +5,8 @@ This is where I write down current ideas.
 ## My ideas so far:
 
 * modify for mobile
+* change colour scheme
 * post actual projects
-* implement basic js
+* implement basic .js
   * option buttons to change languages
-* add spotify link or tab
+* add Spotify link or tab
